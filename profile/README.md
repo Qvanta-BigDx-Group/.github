@@ -5,25 +5,11 @@
 
 <div align="center">
 
-<img src="banner.svg" alt="Qvanta BigΔx — Security for the quantum era" width="100%" />
-
-<br/><br/>
-
-<img src="logo-q-256.png" alt="Qvanta" width="64" />
-
-# Qvanta® BigΔx™
-
-### Security for the quantum era.
-
-Encryption, malware protection and secure messaging for businesses, government agencies and research teams.
+<a href="https://qvanta.io"><img src="banner.svg" alt="Qvanta BigΔx. Security for the quantum era. Encryption, malware protection and secure messaging for businesses, government agencies and research teams." width="100%" /></a>
 
 <br/>
 
-<a href="https://qvanta.io"><img src="https://img.shields.io/badge/Website-qvanta.io-0A1424?style=for-the-badge&labelColor=2F5BEA&color=0A1424" alt="qvanta.io" /></a>
-&nbsp;
-<a href="https://qvanta.io/contact?type=demo"><img src="https://img.shields.io/badge/Request%20a%20demo-FFFFFF?style=for-the-badge&labelColor=2F5BEA&color=FFFFFF" alt="Request a demo" /></a>
-&nbsp;
-<a href="https://qvanta.io/products"><img src="https://img.shields.io/badge/All%20products-9DB5FF?style=for-the-badge&labelColor=101C33&color=9DB5FF" alt="All products" /></a>
+<a href="https://qvanta.io"><img src="link-site.svg" alt="Website: qvanta.io" height="40" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/qvanta-security-group/"><img src="link-linkedin.svg" alt="Qvanta on LinkedIn" height="40" /></a>&nbsp;&nbsp;<a href="https://github.com/Qvanta-BigDx-Group"><img src="link-github.svg" alt="Qvanta on GitHub" height="40" /></a>&nbsp;&nbsp;<a href="https://qvanta.io/contact?type=demo"><img src="link-demo.svg" alt="Request a demo" height="40" /></a>
 
 </div>
 
@@ -100,7 +86,7 @@ We track the hardest open problems in mathematics and cryptography, and what AI 
 
 <div align="center">
 
-[Website](https://qvanta.io) · [Products](https://qvanta.io/products) · [Government](https://qvanta.io/government) · [Research](https://qvanta.io/research) · [Company](https://qvanta.io/company) · [Contact](https://qvanta.io/contact)
+[Website](https://qvanta.io) · [Products](https://qvanta.io/products) · [Government](https://qvanta.io/government) · [Research](https://qvanta.io/research) · [Company](https://qvanta.io/company) · [Contact](https://qvanta.io/contact) · [LinkedIn](https://www.linkedin.com/company/qvanta-security-group/) · [GitHub](https://github.com/Qvanta-BigDx-Group)
 
 <sub>Qvanta® software and services are intended for lawful and authorized use only.</sub>
 
