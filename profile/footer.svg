@@ -9,5 +9,5 @@
   <circle cx="72" cy="60" r="18" fill="none" stroke="#2F5BEA" stroke-width="2"/>
   <circle cx="72" cy="60" r="6" fill="#9DB5FF"/>
   <text x="110" y="54" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">Private engineering home</text>
-  <text x="110" y="80" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" fill="#97A3B6">Repos stay private. The public face is qvanta.io</text>
+  <text x="110" y="80" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" fill="#97A3B6">Product code stays private. Open research is published here.</text>
 </svg>
