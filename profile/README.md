@@ -70,9 +70,7 @@ We track the hardest open problems in mathematics and cryptography, and what AI 
 
 [Mathematics](https://qvanta.io/research/math) · [Cryptography](https://qvanta.io/research/crypto) · [Academy](https://qvanta.io/research/academy)
 
-<!-- ERDOS-REPO: uncomment once the public repository exists.
-**Erdős problems #242 and #624:** our proofs, with Lean formalizations, published for review in [erdos](https://github.com/Qvanta-BigDx-Group/erdos).
--->
+**Erdős problems #242 and #624:** our preprints, Lean formalizations and verification scripts, published for review in [Erdos](https://github.com/Qvanta-BigDx-Group/Erdos).
 
 </div>
 
