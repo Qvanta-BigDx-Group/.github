@@ -6,7 +6,7 @@ Qvanta® builds quantum-safe security software. Treat this organization accordin
 
 Do **not** open a public GitHub issue for security reports.
 
-Use the contact flow on [qvanta.io](https://qvanta.io/Contact.dc.html) and mark the request as security-related, or email the address published on the company site contact page.
+Email [security@qvanta.io](mailto:security@qvanta.io), or use the reporting path on [qvanta.io/company#security](https://qvanta.io/company#security). QVNT reports go through [token.qvanta.io/security](https://token.qvanta.io/security). Product help for the BigΔx™ apps is on [bigdx.co/support](https://bigdx.co/support). QVNT help is on [token.qvanta.io/support](https://token.qvanta.io/support).
 
 Please include:
 - Affected product or repository (if known)
@@ -25,3 +25,5 @@ We will acknowledge receipt and coordinate disclosure.
 ## Supported surfaces
 
 Security updates are delivered through Qvanta product channels and private repositories maintained by `@Qvanta-BigDx-Group/qvanta-team`.
+
+Public reporting files: [qvanta.io/.well-known/security.txt](https://qvanta.io/.well-known/security.txt)
