@@ -27,13 +27,13 @@
 
 ### Research
 
-Math research is a priority. We work on Erdős problems with AI-assisted proofs, and a result counts only when its Lean proof compiles. Current Qvanta work covers [Erdős problem #242](https://www.erdosproblems.com/242), the Erdős–Straus conjecture, and [Erdős problem #624](https://www.erdosproblems.com/624), the Erdős–Hajnal threshold. Both problems remain open. The checked partial results are reductions, families, and bounds.
+Math research is a priority. We work on Erdős problems with AI-assisted proofs, and a result counts only when its Lean proof compiles. We also work on a Lean checker for the Riemann hypothesis: an independent verification of the published Lean formalization. Current Qvanta work covers [Erdős problem #242](https://www.erdosproblems.com/242), the Erdős–Straus conjecture, and [Erdős problem #624](https://www.erdosproblems.com/624), the Erdős–Hajnal threshold. Both problems remain open. The checked partial results are reductions, families, and bounds.
 
-We are checking the Riemann hypothesis. [qvanta.io/research/math/landmark](https://qvanta.io/research/math/landmark) tracks the November 20, 2026 Lean formalization posted by Levent Alpöge at Anthropic, and it now records Qvanta’s independent check. That check is in progress. The source matches the pinned readable edition, and a preliminary replay of the statement definitions passed. Compiling the proofs from source, the axiom checks, and the full kernel replay are still underway. The public GitHub write-up is not finished, so the math page carries the status until it is.
+The Riemann hypothesis check is a Lean verification, and it is still in progress. Qvanta is independently checking the published Lean formalization of the Riemann hypothesis and of the generalized Riemann hypothesis for Dirichlet L-functions. The mathematical argument and the Lean proofs belong to the upstream authors. This is a reproduction check. It does not mark the Riemann hypothesis as settled. [qvanta.io/research/math/landmark](https://qvanta.io/research/math/landmark) tracks the November 20, 2026 Lean formalization posted by Levent Alpöge at Anthropic. The source matches the pinned readable edition, and a preliminary replay of the statement definitions passed. Compiling the proofs from source, the axiom checks, and the full kernel replay are still underway. No paper accompanies this check. The public GitHub write-up is not finished, so the math page carries the status until the repository is public.
 
 The wider research program also covers cryptography and secure digital assets.
 
-[Mathematics](https://qvanta.io/research/math) · [Erdős problems](https://qvanta.io/research/math/erdos) · [Landmark claims](https://qvanta.io/research/math/landmark) · [Cryptography](https://qvanta.io/research/crypto) · [Blockchain security](https://qvanta.io/research#blockchain-detail)
+[Mathematics](https://qvanta.io/research/math) · [Erdős problems](https://qvanta.io/research/math/erdos) · [Riemann hypothesis check](https://qvanta.io/research/math/landmark) · [Cryptography](https://qvanta.io/research/crypto) · [Blockchain security](https://qvanta.io/research#blockchain-detail)
 
 </div>
 
@@ -95,7 +95,7 @@ The wider research program also covers cryptography and secure digital assets.
 
 <div align="center">
 
-[Qvanta](https://qvanta.io) · [BigΔx](https://bigdx.co) · [Products](https://bigdx.co/products) · [Pro](https://bigdx.co/pro) · [Support](https://bigdx.co/support) · [Government](https://qvanta.io/government) · [Research](https://qvanta.io/research) · [Mathematics](https://qvanta.io/research/math) · [Erdős problems](https://qvanta.io/research/math/erdos) · [Company](https://qvanta.io/company) · [Contact](https://qvanta.io/contact) · [LinkedIn](https://www.linkedin.com/company/qvanta-security-group/)
+[Qvanta](https://qvanta.io) · [BigΔx](https://bigdx.co) · [Products](https://bigdx.co/products) · [Pro](https://bigdx.co/pro) · [Support](https://bigdx.co/support) · [Government](https://qvanta.io/government) · [Research](https://qvanta.io/research) · [Mathematics](https://qvanta.io/research/math) · [Erdős problems](https://qvanta.io/research/math/erdos) · [Riemann hypothesis check](https://qvanta.io/research/math/landmark) · [Company](https://qvanta.io/company) · [Contact](https://qvanta.io/contact) · [LinkedIn](https://www.linkedin.com/company/qvanta-security-group/)
 
 <sub>Qvanta® software and services are intended for lawful and authorized use only.</sub>
 
