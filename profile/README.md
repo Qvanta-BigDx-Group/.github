@@ -11,19 +11,7 @@
 
 <br/>
 
-<a href="https://qvanta.io"><img src="link-site.svg" alt="Company website: qvanta.io" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.co"><img src="link-bigdx.svg" alt="Product website: bigdx.co" height="40" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/qvanta-security-group/"><img src="link-linkedin.svg" alt="Qvanta on LinkedIn" height="40" /></a>&nbsp;&nbsp;<a href="https://qvanta.io/contact?type=demo"><img src="link-demo.svg" alt="Request a demo" height="40" /></a>
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="divider.svg" alt="" width="720" />
-</div>
-
-<br/>
-
-<div align="center">
+<a href="https://qvanta.io"><img src="link-site.svg" alt="Company website: qvanta.io" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.co"><img src="link-bigdx.svg" alt="Product website: bigdx.co" height="40" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/qvanta-security-group/"><img src="link-linkedin.svg" alt="Qvanta on LinkedIn" height="40" /></a>
 
 ### Research
 
