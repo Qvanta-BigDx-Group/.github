@@ -5,7 +5,7 @@
     <rect x="40" y="70" width="420" height="72" rx="16" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.1"/>
     <text x="68" y="112" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" fill="#7FE0D2">01</text>
     <text x="110" y="112" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">Businesses</text>
-    <text x="268" y="112" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Products and token →</text>
+    <text x="268" y="112" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Products →</text>
   </g>
   <g>
     <rect x="500" y="70" width="420" height="72" rx="16" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.1"/>

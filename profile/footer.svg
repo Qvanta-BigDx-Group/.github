@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="120" viewBox="0 0 960 120" role="img" aria-label="Company site qvanta.io. Product site bigdx.co. Token site token.qvanta.io.">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="120" viewBox="0 0 960 120" role="img" aria-label="Company site qvanta.io. Product site bigdx.co.">
   <rect width="960" height="120" rx="20" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.1"/>
   <circle cx="72" cy="60" r="18" fill="none" stroke="#7FE0D2" stroke-width="2"/>
   <circle cx="72" cy="60" r="6" fill="#7FE0D2"/>
-  <text x="110" y="54" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">Three public sites</text>
-  <text x="110" y="80" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" fill="#97A3B6">qvanta.io for the company. bigdx.co for the five products. token.qvanta.io for QVNT.</text>
+  <text x="110" y="54" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">Two public sites</text>
+  <text x="110" y="80" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" fill="#97A3B6">qvanta.io for the company. bigdx.co for the five products.</text>
 </svg>
