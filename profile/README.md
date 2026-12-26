@@ -5,8 +5,6 @@
 
 <div align="center">
 
-<a href="https://qvanta.io"><img src="logo-q-256.png" alt="Qvanta logo" width="128" /></a>
-
 <br/>
 
 <a href="https://qvanta.io"><img src="banner.svg" alt="Qvanta BigΔx and QVNT. Security for the quantum era. Encryption, malware protection, and secure messaging for businesses, government agencies and research teams." width="100%" /></a>
