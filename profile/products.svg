@@ -1,29 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" aria-label="Product roadmap: QVNT on TestNet; ARCANUM and MURMUR in development; VIGIL, NOESIS and BASTION pending">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" aria-label="Product roadmap: ARCANUM and MURMUR in development; VIGIL, NOESIS and BASTION pending">
   <rect width="1120" height="470" rx="24" fill="#061A1D"/>
   <text x="560" y="42" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="15" font-weight="600" letter-spacing="3" fill="#7FE0D2">OUR PRODUCT ROADMAP</text>
   <g>
-    <rect x="40" y="70" width="330" height="170" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="64" y="112" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7FE0D2">QVNT</text>
-    <text x="64" y="142" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="20" font-weight="600" fill="#F2F4F8">Qvanta Token</text>
-    <text x="64" y="170" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Live on Algorand TestNet. MainNet pending.</text>
-    <rect x="64" y="194" width="92" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
-    <text x="76" y="211.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">On TestNet</text>
+    <rect x="40" y="70" width="510" height="170" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="64" y="112" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7FE0D2">ARCANUM</text>
+    <text x="64" y="142" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="20" font-weight="600" fill="#F2F4F8">Quantum Secure Vault</text>
+    <text x="64" y="170" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Storage for data that has to stay private.</text>
+    <rect x="64" y="194" width="128" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
+    <text x="76" y="211.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">In development</text>
   </g>
   <g>
-    <rect x="395" y="70" width="330" height="170" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="419" y="112" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7FE0D2">ARCANUM</text>
-    <text x="419" y="142" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="20" font-weight="600" fill="#F2F4F8">Quantum Secure Vault</text>
-    <text x="419" y="170" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Storage for data that has to stay private.</text>
-    <rect x="419" y="194" width="128" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
-    <text x="431" y="211.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">In development</text>
-  </g>
-  <g>
-    <rect x="750" y="70" width="330" height="170" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="774" y="112" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7FE0D2">MURMUR</text>
-    <text x="774" y="142" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="20" font-weight="600" fill="#F2F4F8">Quantum Whisper</text>
-    <text x="774" y="170" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Encrypted messaging for sensitive teams.</text>
-    <rect x="774" y="194" width="128" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
-    <text x="786" y="211.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">In development</text>
+    <rect x="570" y="70" width="510" height="170" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="594" y="112" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7FE0D2">MURMUR</text>
+    <text x="594" y="142" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="20" font-weight="600" fill="#F2F4F8">Quantum Whisper</text>
+    <text x="594" y="170" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Encrypted messaging for sensitive teams.</text>
+    <rect x="594" y="194" width="128" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
+    <text x="606" y="211.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">In development</text>
   </g>
   <g>
     <rect x="40" y="265" width="330" height="170" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
