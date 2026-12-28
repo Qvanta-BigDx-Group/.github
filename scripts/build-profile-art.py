@@ -7,7 +7,7 @@ The snake eats the real commits on origin/main of the given repositories, one
 square per day (UTC) for the last 26 weeks. Only daily totals are drawn: no
 repository names, messages or authors. Pass every public and private clone.
 """
-import collections, datetime as dt, subprocess, sys
+import collections, datetime as dt, json, subprocess, sys
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "profile"
@@ -70,20 +70,50 @@ def snake(days, today, label):
 
 
 def stack():
-    groups = [("CRYPTOGRAPHY", ["ML-KEM · FIPS 203", "ML-DSA · FIPS 204", "AES-256 · FIPS 197", "SHA-2 · FIPS 180-4"]),
-              ("FORMAL PROOFS", ["Lean 4", "Mathlib"]), ("APPS", ["Swift", "iOS"]),
-              ("AI AND RESEARCH", ["Python"]), ("WEB", ["JavaScript", "Cloudflare"]), ("DIGITAL ASSETS", ["Algorand"])]
-    spots = [(40, 70, 1040), (40, 200, 510), (570, 200, 510), (40, 330, 330), (395, 330, 330), (750, 330, 330)]
-    s = f'<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="480" viewBox="0 0 1120 480" role="img" aria-label="What we build with: {"; ".join(g + ": " + ", ".join(i) for g, i in groups)}">\n<rect width="1120" height="480" rx="24" fill="#061A1D"/>\n<text x="560" y="42" text-anchor="middle" {FONT} font-size="15" font-weight="600" letter-spacing="3" fill="#7FE0D2">WHAT WE BUILD WITH</text>\n'
-    for (name, items), (x, y, w) in zip(groups, spots):
-        s += f'<rect x="{x}" y="{y}" width="{w}" height="110" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/><text x="{x + 24}" y="{y + 36}" {FONT} font-size="13" font-weight="700" letter-spacing="1.5" fill="#7FE0D2">{name}</text>'
-        cx = x + 24
-        for i in items:
-            cw = round(len(i) * 8.6 + 30)
-            s += f'<rect x="{cx}" y="{y + 54}" width="{cw}" height="34" rx="17" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/><text x="{cx + cw / 2}" y="{y + 76}" text-anchor="middle" {FONT} font-size="15" font-weight="600" fill="#F2F4F8">{i}</text>'
-            cx += cw + 12
-        s += "\n"
-    return s + "</svg>\n"
+    logo = json.loads(Path(__file__).with_name("stack-icons.json").read_text())
+    line = 'fill="none" stroke="#7FE0D2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"'
+    # Drawn here, not official logos: these have no logo in Simple Icons.
+    own = {
+        "key": f'<g {line}><circle cx="8" cy="8" r="5"/><path d="M11.6 11.6 21 21M17 17l3-3M14 14l2.5-2.5"/></g>',
+        "sign": f'<g {line}><path d="M4 16 15.5 4.5l4 4L8 20H4zM13 7l4 4M12 21h9"/></g>',
+        "lock": f'<g {line}><rect x="4" y="10.5" width="16" height="11" rx="2.5"/><path d="M7.5 10.5V7a4.5 4.5 0 0 1 9 0v3.5M12 15v2.5"/></g>',
+        "hash": f'<g {line}><path d="M9.5 3 7 21M17 3l-2.5 18M4 9h17M3 15.5h17"/></g>',
+        "rattle": f'<g {line}><circle cx="15" cy="9" r="6"/><path d="M10.7 13.3 3.5 20.5M2.5 18.5l3 3M12 9h6"/></g>',
+        "circuit": f'<g {line}><path d="M2 7h4M12 7h10M2 17h15"/><rect x="6" y="4" width="6" height="6" rx="1.2"/><circle cx="17" cy="17" r="3"/><path d="M17 7v13M20 17h2"/></g><circle cx="17" cy="7" r="1.8" fill="#F2F4F8"/>',
+        "penny": f'<g {line}><circle cx="12" cy="12" r="9.5"/><path d="M9.5 17.5v-11h3.2a3.2 3.2 0 0 1 0 6.4H9.5"/></g>',
+        "qsharp": f'<g {line}><circle cx="7.5" cy="12" r="5.5"/><path d="M9 14.5l4 4M17 6.5l-1.5 11M21 6.5l-1.5 11M14.5 10h8M14 14h8"/></g>',
+        "wave": f'<g {line}><path d="M1.5 12c1.5 0 1.5-2 3-2s1.7 6 3.2 6S10 3 12 3s2.800 13 4.300 13 1.700-6 3.200-6 1.500 2 3 2"/><path d="M2 21h20" stroke-opacity=".5"/></g>',
+        "forall": f'<g {line}><path d="M3.5 3.5 12 21l8.5-17.5M6.8 10.5h10.4"/></g>',
+        "sum": f'<g {line}><path d="M19 6.5V3.5H5l7.5 8.5L5 20.5h14v-3"/></g>',
+        "matrix": f'<g {line}><path d="M7 3H3.5v18H7M17 3h3.5v18H17"/></g><g fill="#F2F4F8"><circle cx="9" cy="8" r="1.6"/><circle cx="15" cy="8" r="1.6"/><circle cx="9" cy="16" r="1.6"/><circle cx="15" cy="16" r="1.6"/></g>',
+    }
+    rows = [
+        [("CRYPTOGRAPHY", [("ML-KEM", "FIPS 203", "key", ""), ("ML-DSA", "FIPS 204", "sign", ""), ("AES-256", "FIPS 197", "lock", ""), ("SHA-2", "FIPS 180-4", "hash", "")])],
+        [("LANGUAGES", [("C++", "", "cplusplus", "#659AD2"), ("Rust", "", "rust", "#F2F4F8"), ("Rattle", "", "rattle", ""), ("Python", "", "python", "#5A9FD4"), ("Swift", "", "swift", "#F05138"), ("JavaScript", "", "javascript", "#F7DF1E"), ("TypeScript", "", "typescript", "#4B8FDB")])],
+        [("MATHEMATICS AND PROOFS", [("Lean 4", "", "forall", ""), ("Mathlib", "", "sum", ""), ("Mathematica", "", "wolframmathematica", "#E8473F"), ("MATLAB", "", "matrix", ""), ("LaTeX", "", "latex", "#3FA7A7")])],
+        [("QUANTUM", [("Qiskit", "", "qiskit", "#8A7CFF"), ("Cirq", "", "circuit", ""), ("PennyLane", "", "penny", ""), ("CUDA-Q", "", "nvidia", "#76B900"), ("Q#", "", "qsharp", ""), ("QuTiP", "", "wave", "")])],
+        [("APPS", [("iOS", "", "ios", "#F2F4F8")]), ("WEB", [("Cloudflare", "", "cloudflare", "#F38020")]), ("DIGITAL ASSETS", [("Algorand", "", "algorand", "#F2F4F8")])],
+    ]
+    label = "; ".join(g + ": " + ", ".join(i[0] for i in items) for row in rows for g, items in row)
+    y, body = 70, ""
+    for row in rows:
+        w = (1040 - 20 * (len(row) - 1)) / len(row)
+        sub = any(i[1] for _, items in row for i in items)
+        th = 112 if sub else 96
+        for n, (name, items) in enumerate(row):
+            x = 40 + n * (w + 20)
+            body += f'<rect x="{x:g}" y="{y}" width="{w:g}" height="{th + 72}" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/><text x="{x + 24:g}" y="{y + 34}" {FONT} font-size="13" font-weight="700" letter-spacing="1.5" fill="#7FE0D2">{name}</text>'
+            tw = (w - 48 - 14 * (len(items) - 1)) / len(items)
+            for k, (text, small, icon, color) in enumerate(items):
+                tx, ty = x + 24 + k * (tw + 14), y + 50
+                art = own.get(icon) or f'<path fill="{color}" d="{logo[icon]}"/>'
+                body += f'<rect x="{tx:.1f}" y="{ty}" width="{tw:.1f}" height="{th}" rx="14" fill="#7FE0D2" fill-opacity="0.07" stroke="#7FE0D2" stroke-opacity="0.22"/><g transform="translate({tx + tw / 2 - 18:.1f} {ty + 16}) scale(1.5)">{art}</g><text x="{tx + tw / 2:.1f}" y="{ty + 77}" text-anchor="middle" {FONT} font-size="15" font-weight="600" fill="#F2F4F8">{text}</text>'
+                if small:
+                    body += f'<text x="{tx + tw / 2:.1f}" y="{ty + 97}" text-anchor="middle" {FONT} font-size="12.5" fill="#97A3B6">{small}</text>'
+            body += "\n"
+        y += th + 92
+    h = y + 20
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="{h}" viewBox="0 0 1120 {h}" role="img" aria-label="What we build with: {label}">\n<rect width="1120" height="{h}" rx="24" fill="#061A1D"/>\n<text x="560" y="42" text-anchor="middle" {FONT} font-size="15" font-weight="600" letter-spacing="3" fill="#7FE0D2">WHAT WE BUILD WITH</text>\n{body}</svg>\n'
 
 
 if __name__ == "__main__":

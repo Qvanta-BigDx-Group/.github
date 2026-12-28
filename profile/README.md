@@ -61,7 +61,7 @@ The wider research program also covers cryptography and secure digital assets.
 <br/>
 
 <div align="center">
-<img src="stack.svg" alt="What we build with. Cryptography: ML-KEM, ML-DSA, AES-256, SHA-2. Formal proofs: Lean 4, Mathlib. Apps: Swift, iOS. AI and research: Python. Web: JavaScript, Cloudflare. Digital assets: Algorand." width="100%" />
+<img src="stack.svg" alt="What we build with. Cryptography: ML-KEM, ML-DSA, AES-256, SHA-2. Languages: C++, Rust, Rattle, Python, Swift, JavaScript, TypeScript. Mathematics and proofs: Lean 4, Mathlib, Mathematica, MATLAB, LaTeX. Quantum: Qiskit, Cirq, PennyLane, CUDA-Q, Q#, QuTiP. Apps: iOS. Web: Cloudflare. Digital assets: Algorand." width="100%" />
 </div>
 
 <br/>
