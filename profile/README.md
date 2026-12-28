@@ -15,9 +15,14 @@
 
 ### Research
 
-Math research is a priority. We work on Erdős problems with AI-assisted proofs, and a result counts only when its Lean proof compiles. We also work on a Lean checker for the Riemann hypothesis: an independent verification of the published Lean formalization. Current Qvanta work covers [Erdős problem #242](https://www.erdosproblems.com/242), the Erdős–Straus conjecture, and [Erdős problem #624](https://www.erdosproblems.com/624), the Erdős–Hajnal threshold. Both problems remain open. The checked partial results are reductions, families, and bounds.
+Math research is a priority. We work on Erdős problems with AI-assisted proofs, and each manuscript says which results are machine-checked in Lean, which are checked by computer, and which remain open.
 
-The Riemann hypothesis check is a Lean verification, and it is still in progress. Qvanta is independently checking the published Lean formalization of the Riemann hypothesis and of the generalized Riemann hypothesis for Dirichlet L-functions. The mathematical argument and the Lean proofs belong to the upstream authors. This is a reproduction check. It does not mark the Riemann hypothesis as settled. [qvanta.io/research/math/landmark](https://qvanta.io/research/math/landmark) tracks the November 20, 2026 Lean formalization posted by Levent Alpöge at Anthropic. The source matches the pinned readable edition, and a preliminary replay of the statement definitions passed. Compiling the proofs from source, the axiom checks, and the full kernel replay are still underway. No paper accompanies this check. The public GitHub write-up is not finished, so the math page carries the status until the repository is public.
+| Public repository | What is in it |
+|---|---|
+| [Erdos](https://github.com/Qvanta-BigDx-Group/Erdos) | Partial results on [problem #242](https://www.erdosproblems.com/242), the Erdős–Straus conjecture, and [problem #624](https://www.erdosproblems.com/624), the Erdős–Hajnal threshold. Neither manuscript settles its problem. |
+| [Riemann_hypothesis_check](https://github.com/Qvanta-BigDx-Group/Riemann_hypothesis_check) | An independent check of the published Lean formalization of the Riemann hypothesis and of GRH for Dirichlet L-functions. |
+
+**Riemann hypothesis check, December 26, 2026:** all 803 modules compiled, the five theorem and axiom checks passed, and Lean's own kernel accepted every module in a full replay. A version we ported to Lean 4.37.1 and Mathlib v4.37.1 passed the same checks. Comparator and external kernels were not run. The mathematical argument and the Lean proofs belong to the [upstream authors](https://github.com/Qvanta-BigDx-Group/Riemann_hypothesis_check#credit-and-provenance). This is a reproduction check and does not mark the Riemann hypothesis as settled.
 
 The wider research program also covers cryptography and secure digital assets.
 
@@ -46,6 +51,24 @@ The wider research program also covers cryptography and secure digital assets.
 </p>
 
 <p align="center"><sub>ARCANUM and MURMUR are in development for iPhone. VIGIL, NOESIS and BASTION are pending. None has been independently audited yet.</sub></p>
+
+<br/>
+
+<div align="center">
+<img src="divider.svg" alt="" width="720" />
+</div>
+
+<br/>
+
+<div align="center">
+<img src="stack.svg" alt="What we build with. Cryptography: ML-KEM, ML-DSA, AES-256, SHA-2. Formal proofs: Lean 4, Mathlib. Apps: Swift, iOS. AI and research: Python. Web: JavaScript, Cloudflare. Digital assets: Algorand." width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+<img src="snake.svg" alt="A teal snake eating the squares of our commit history" width="100%" />
+</div>
 
 <br/>
 
