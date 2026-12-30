@@ -11,7 +11,7 @@
 
 <br/>
 
-<a href="https://qvanta.io"><img src="link-site.svg" alt="Company website: qvanta.io" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.co"><img src="link-bigdx.svg" alt="Product website: bigdx.co" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.dev"><img src="link-dev.svg" alt="Robotics website: bigdx.dev" height="40" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/qvanta-security-group/"><img src="link-linkedin.svg" alt="Qvanta on LinkedIn" height="40" /></a>
+<a href="https://qvanta.io"><img src="link-site.svg" alt="Company website: qvanta.io" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.co"><img src="link-bigdx.svg" alt="Product website: bigdx.co" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.dev"><img src="link-dev.svg" alt="Robotics website: bigdx.dev" height="40" /></a>
 
 ### Research
 
@@ -116,7 +116,7 @@ The wider research program also covers cryptography and secure digital assets.
 
 <div align="center">
 
-[Qvanta](https://qvanta.io) · [BigΔx](https://bigdx.co) · [Products](https://bigdx.co/products) · [Robotics](https://bigdx.dev) · [Pro](https://bigdx.co/pro) · [Support](https://bigdx.co/support) · [Government](https://qvanta.io/government) · [Research](https://qvanta.io/research) · [Mathematics](https://qvanta.io/research/math) · [Erdős problems](https://qvanta.io/research/math/erdos) · [Riemann hypothesis check](https://qvanta.io/research/math/landmark) · [Company](https://qvanta.io/company) · [Contact](https://qvanta.io/contact) · [LinkedIn](https://www.linkedin.com/company/qvanta-security-group/)
+[Qvanta](https://qvanta.io) · [BigΔx](https://bigdx.co) · [Products](https://bigdx.co/products) · [Robotics](https://bigdx.dev) · [Pro](https://bigdx.co/pro) · [Support](https://bigdx.co/support) · [Government](https://qvanta.io/government) · [Research](https://qvanta.io/research) · [Mathematics](https://qvanta.io/research/math) · [Erdős problems](https://qvanta.io/research/math/erdos) · [Riemann hypothesis check](https://qvanta.io/research/math/landmark) · [Company](https://qvanta.io/company) · [Contact](https://qvanta.io/contact)
 
 <sub>Qvanta® software and services are intended for lawful and authorized use only.</sub>
 
