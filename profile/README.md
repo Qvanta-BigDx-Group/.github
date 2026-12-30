@@ -1,6 +1,6 @@
 <!--
   Org profile → https://github.com/Qvanta-BigDx-Group
-  Copy and links follow https://qvanta.io, https://bigdx.co, and https://bigdx.dev
+  Copy and links follow https://qvanta.io, https://bigdx.co, https://bigdx.dev and https://token.qvanta.io
 -->
 
 <div align="center">
@@ -11,7 +11,7 @@
 
 <br/>
 
-<a href="https://qvanta.io"><img src="link-site.svg" alt="Company website: qvanta.io" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.co"><img src="link-bigdx.svg" alt="Product website: bigdx.co" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.dev"><img src="link-dev.svg" alt="Robotics website: bigdx.dev" height="40" /></a>
+<a href="https://qvanta.io"><img src="link-site.svg" alt="Company website: qvanta.io" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.co"><img src="link-bigdx.svg" alt="Product website: bigdx.co" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.dev"><img src="link-dev.svg" alt="Robotics website: bigdx.dev" height="40" /></a>&nbsp;&nbsp;<a href="https://token.qvanta.io"><img src="link-token.svg" alt="Token website: token.qvanta.io" height="40" /></a>
 
 ### Research
 
@@ -39,7 +39,7 @@ The wider research program also covers cryptography and secure digital assets.
 <br/>
 
 <div align="center">
-<img src="products.svg" alt="Products from bigdx.co and bigdx.dev. ARCANUM and MURMUR are in private testing. NOESIS, VIGIL, BASTION, and the robotics products are coming soon." width="100%" />
+<img src="products.svg" alt="Products from bigdx.co and bigdx.dev. ARCANUM and MURMUR are in private testing. Their editions for industry and government are planned. NOESIS, VIGIL, BASTION, and the robotics products are coming soon." width="100%" />
 </div>
 
 <p align="center">
@@ -50,7 +50,7 @@ The wider research program also covers cryptography and secure digital assets.
   <a href="https://bigdx.co/products/bastion">BASTION</a>
 </p>
 
-<p align="center"><sub>BigΔx™ on bigdx.co. ARCANUM and MURMUR are coming soon and in private testing. NOESIS, VIGIL, and BASTION are coming soon. None has been independently audited yet.</sub></p>
+<p align="center"><sub>BigΔx™ on bigdx.co. ARCANUM and MURMUR are coming soon and in private testing. Their editions for industry and government, shown in teal, are planned and not certified. NOESIS, VIGIL, and BASTION are coming soon. None has been independently audited yet.</sub></p>
 
 <p align="center">
   <a href="https://bigdx.dev/#small">Small UAVs</a> ·
@@ -61,6 +61,20 @@ The wider research program also covers cryptography and secure digital assets.
 </p>
 
 <p align="center"><sub>Qvanta® Robotics on bigdx.dev. Small UAVs, Medium UAVs, Embodied AI, C3rebelum AI by Qvanta, and AIMetr by BioNorthTech are coming soon.</sub></p>
+
+<br/>
+
+<div align="center">
+<a href="https://token.qvanta.io"><img src="token.svg" alt="QVNT, the Qvanta token, on Algorand TestNet. Asset 781804190. Fixed supply 1,930,000,000. MainNet is pending, no sale is open, and QVNT pays for nothing yet." width="100%" /></a>
+</div>
+
+<p align="center">
+  <a href="https://token.qvanta.io">QVNT token</a> ·
+  <a href="https://token.qvanta.io/whitepaper">White paper</a> ·
+  <a href="https://qvanta.io/token">Overview</a>
+</p>
+
+<p align="center"><sub>QVNT is on Algorand TestNet only. MainNet is pending. No sale is open, and QVNT pays for nothing yet. This is not an offer to sell or a request to buy.</sub></p>
 
 <br/>
 
@@ -107,16 +121,16 @@ The wider research program also covers cryptography and secure digital assets.
 <br/>
 
 <div align="center">
-<img src="footer.svg" alt="Three public sites: qvanta.io for the company, bigdx.co for BigΔx, and bigdx.dev for robotics." width="920" />
+<img src="footer.svg" alt="Four public sites: qvanta.io for the company, bigdx.co for BigΔx, bigdx.dev for robotics, and token.qvanta.io for the QVNT token." width="920" />
 </div>
 
-<p align="center">Product pages, Pro, and support for the five BigΔx™ apps live on <a href="https://bigdx.co">bigdx.co</a>. The robotics products live on <a href="https://bigdx.dev">bigdx.dev</a>.</p>
+<p align="center">Product pages, Pro, and support for the five BigΔx™ apps live on <a href="https://bigdx.co">bigdx.co</a>. The robotics products live on <a href="https://bigdx.dev">bigdx.dev</a>. The QVNT token has its own site, <a href="https://token.qvanta.io">token.qvanta.io</a>.</p>
 
 <br/>
 
 <div align="center">
 
-[Qvanta](https://qvanta.io) · [BigΔx](https://bigdx.co) · [Products](https://bigdx.co/products) · [Robotics](https://bigdx.dev) · [Pro](https://bigdx.co/pro) · [Support](https://bigdx.co/support) · [Government](https://qvanta.io/government) · [Research](https://qvanta.io/research) · [Mathematics](https://qvanta.io/research/math) · [Erdős problems](https://qvanta.io/research/math/erdos) · [Riemann hypothesis check](https://qvanta.io/research/math/landmark) · [Company](https://qvanta.io/company) · [Contact](https://qvanta.io/contact)
+[Qvanta](https://qvanta.io) · [BigΔx](https://bigdx.co) · [Products](https://bigdx.co/products) · [Robotics](https://bigdx.dev) · [Token](https://token.qvanta.io) · [Pro](https://bigdx.co/pro) · [Support](https://bigdx.co/support) · [Government](https://qvanta.io/government) · [Research](https://qvanta.io/research) · [Mathematics](https://qvanta.io/research/math) · [Erdős problems](https://qvanta.io/research/math/erdos) · [Riemann hypothesis check](https://qvanta.io/research/math/landmark) · [Company](https://qvanta.io/company) · [Contact](https://qvanta.io/contact)
 
 <sub>Qvanta® software and services are intended for lawful and authorized use only.</sub>
 
