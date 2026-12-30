@@ -1,6 +1,6 @@
 <!--
   Org profile → https://github.com/Qvanta-BigDx-Group
-  Copy and links follow https://qvanta.io and https://bigdx.co
+  Copy and links follow https://qvanta.io, https://bigdx.co, and https://bigdx.dev
 -->
 
 <div align="center">
@@ -11,7 +11,7 @@
 
 <br/>
 
-<a href="https://qvanta.io"><img src="link-site.svg" alt="Company website: qvanta.io" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.co"><img src="link-bigdx.svg" alt="Product website: bigdx.co" height="40" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/qvanta-security-group/"><img src="link-linkedin.svg" alt="Qvanta on LinkedIn" height="40" /></a>
+<a href="https://qvanta.io"><img src="link-site.svg" alt="Company website: qvanta.io" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.co"><img src="link-bigdx.svg" alt="Product website: bigdx.co" height="40" /></a>&nbsp;&nbsp;<a href="https://bigdx.dev"><img src="link-dev.svg" alt="Robotics website: bigdx.dev" height="40" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/qvanta-security-group/"><img src="link-linkedin.svg" alt="Qvanta on LinkedIn" height="40" /></a>
 
 ### Research
 
@@ -39,18 +39,28 @@ The wider research program also covers cryptography and secure digital assets.
 <br/>
 
 <div align="center">
-<a href="https://bigdx.co/products"><img src="products.svg" alt="Our product roadmap: ARCANUM and MURMUR in development; VIGIL, NOESIS and BASTION pending" width="100%" /></a>
+<img src="products.svg" alt="Products from bigdx.co and bigdx.dev. ARCANUM and MURMUR are in private testing. NOESIS, VIGIL, BASTION, and the robotics products are coming soon." width="100%" />
 </div>
 
 <p align="center">
   <a href="https://bigdx.co/products/arcanum">ARCANUM</a> ·
   <a href="https://bigdx.co/products/murmur">MURMUR</a> ·
-  <a href="https://bigdx.co/products/vigil">VIGIL</a> ·
   <a href="https://bigdx.co/products/noesis">NOESIS</a> ·
+  <a href="https://bigdx.co/products/vigil">VIGIL</a> ·
   <a href="https://bigdx.co/products/bastion">BASTION</a>
 </p>
 
-<p align="center"><sub>ARCANUM and MURMUR are in development for iPhone. VIGIL, NOESIS and BASTION are pending. None has been independently audited yet.</sub></p>
+<p align="center"><sub>BigΔx™ on bigdx.co. ARCANUM and MURMUR are coming soon and in private testing. NOESIS, VIGIL, and BASTION are coming soon. None has been independently audited yet.</sub></p>
+
+<p align="center">
+  <a href="https://bigdx.dev/#small">Small UAVs</a> ·
+  <a href="https://bigdx.dev/#medium">Medium UAVs</a> ·
+  <a href="https://bigdx.dev/#embodied-ai">Embodied AI</a> ·
+  <a href="https://bigdx.dev/#c3rebelum">C3rebelum AI</a> ·
+  <a href="https://bigdx.dev/#aimetr">AIMetr</a>
+</p>
+
+<p align="center"><sub>Qvanta® Robotics on bigdx.dev. Small UAVs, Medium UAVs, Embodied AI, C3rebelum AI by Qvanta, and AIMetr by BioNorthTech are coming soon.</sub></p>
 
 <br/>
 
@@ -97,16 +107,16 @@ The wider research program also covers cryptography and secure digital assets.
 <br/>
 
 <div align="center">
-<img src="footer.svg" alt="Two public sites: qvanta.io for the company, and bigdx.co for the five products." width="920" />
+<img src="footer.svg" alt="Three public sites: qvanta.io for the company, bigdx.co for BigΔx, and bigdx.dev for robotics." width="920" />
 </div>
 
-<p align="center">Product pages, Pro, and support for the five BigΔx™ apps live on <a href="https://bigdx.co">bigdx.co</a>.</p>
+<p align="center">Product pages, Pro, and support for the five BigΔx™ apps live on <a href="https://bigdx.co">bigdx.co</a>. The robotics products live on <a href="https://bigdx.dev">bigdx.dev</a>.</p>
 
 <br/>
 
 <div align="center">
 
-[Qvanta](https://qvanta.io) · [BigΔx](https://bigdx.co) · [Products](https://bigdx.co/products) · [Pro](https://bigdx.co/pro) · [Support](https://bigdx.co/support) · [Government](https://qvanta.io/government) · [Research](https://qvanta.io/research) · [Mathematics](https://qvanta.io/research/math) · [Erdős problems](https://qvanta.io/research/math/erdos) · [Riemann hypothesis check](https://qvanta.io/research/math/landmark) · [Company](https://qvanta.io/company) · [Contact](https://qvanta.io/contact) · [LinkedIn](https://www.linkedin.com/company/qvanta-security-group/)
+[Qvanta](https://qvanta.io) · [BigΔx](https://bigdx.co) · [Products](https://bigdx.co/products) · [Robotics](https://bigdx.dev) · [Pro](https://bigdx.co/pro) · [Support](https://bigdx.co/support) · [Government](https://qvanta.io/government) · [Research](https://qvanta.io/research) · [Mathematics](https://qvanta.io/research/math) · [Erdős problems](https://qvanta.io/research/math/erdos) · [Riemann hypothesis check](https://qvanta.io/research/math/landmark) · [Company](https://qvanta.io/company) · [Contact](https://qvanta.io/contact) · [LinkedIn](https://www.linkedin.com/company/qvanta-security-group/)
 
 <sub>Qvanta® software and services are intended for lawful and authorized use only.</sub>
 

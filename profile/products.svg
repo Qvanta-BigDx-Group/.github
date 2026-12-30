@@ -1,44 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" aria-label="Product roadmap: ARCANUM and MURMUR in development; VIGIL, NOESIS and BASTION pending">
-  <rect width="1120" height="470" rx="24" fill="#061A1D"/>
-  <text x="560" y="42" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="15" font-weight="600" letter-spacing="3" fill="#7FE0D2">OUR PRODUCT ROADMAP</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="838" viewBox="0 0 1120 838" role="img" aria-label="Products from bigdx.co and bigdx.dev. ARCANUM and MURMUR are in private testing. NOESIS, VIGIL, BASTION and the robotics products are coming soon.">
+  <rect width="1120" height="838" rx="24" fill="#061A1D"/>
+  <text x="560" y="42" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="15" font-weight="600" letter-spacing="3" fill="#7FE0D2">PRODUCTS</text>
+  <text x="560" y="78" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">bigdx.co · BigΔx</text>
   <g>
-    <rect x="40" y="70" width="510" height="170" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="64" y="112" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7FE0D2">ARCANUM</text>
-    <text x="64" y="142" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="20" font-weight="600" fill="#F2F4F8">Quantum Secure Vault</text>
-    <text x="64" y="170" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Storage for data that has to stay private.</text>
-    <rect x="64" y="194" width="128" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
-    <text x="76" y="211.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">In development</text>
+    <rect x="40" y="108" width="510" height="148" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="64" y="142" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1" fill="#7FE0D2">ARCANUM</text>
+    <text x="64" y="172" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">Quantum Secure Vault</text>
+    <text x="64" y="198" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Photos, passport, ID and documents.</text>
+    <rect x="64" y="216" width="132" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
+    <text x="76" y="233.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">In private testing</text>
   </g>
   <g>
-    <rect x="570" y="70" width="510" height="170" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="594" y="112" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7FE0D2">MURMUR</text>
-    <text x="594" y="142" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="20" font-weight="600" fill="#F2F4F8">Quantum Whisper</text>
-    <text x="594" y="170" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Encrypted messaging for sensitive teams.</text>
-    <rect x="594" y="194" width="128" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
-    <text x="606" y="211.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">In development</text>
+    <rect x="570" y="108" width="510" height="148" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="594" y="142" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1" fill="#7FE0D2">MURMUR</text>
+    <text x="594" y="172" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">Quantum Whisper</text>
+    <text x="594" y="198" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Messages for the people you trust.</text>
+    <rect x="594" y="216" width="132" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
+    <text x="606" y="233.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">In private testing</text>
   </g>
   <g>
-    <rect x="40" y="265" width="330" height="170" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="64" y="307" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7FE0D2">VIGIL</text>
-    <text x="64" y="337" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="20" font-weight="600" fill="#F2F4F8">Quantum Antivirus</text>
-    <text x="64" y="365" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Catches malware that rewrites itself.</text>
-    <rect x="64" y="389" width="78" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
-    <text x="76" y="406.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">Pending</text>
+    <rect x="40" y="272" width="330" height="148" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="64" y="306" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1" fill="#7FE0D2">NOESIS</text>
+    <text x="64" y="336" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">Quantum AI Firewall</text>
+    <text x="64" y="362" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">An AI firewall in a box.</text>
+    <rect x="64" y="380" width="100" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
+    <text x="76" y="397.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">Coming soon</text>
   </g>
   <g>
-    <rect x="395" y="265" width="330" height="170" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="419" y="307" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7FE0D2">NOESIS</text>
-    <text x="419" y="337" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="20" font-weight="600" fill="#F2F4F8">Quantum AI Firewall</text>
-    <text x="419" y="365" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Controls what AI models and agents can do.</text>
-    <rect x="419" y="389" width="78" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
-    <text x="431" y="406.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">Pending</text>
+    <rect x="395" y="272" width="330" height="148" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="419" y="306" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1" fill="#7FE0D2">VIGIL</text>
+    <text x="419" y="336" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">Quantum Antivirus</text>
+    <text x="419" y="362" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Always watching what programs do.</text>
+    <rect x="419" y="380" width="100" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
+    <text x="431" y="397.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">Coming soon</text>
   </g>
   <g>
-    <rect x="750" y="265" width="330" height="170" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="774" y="307" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7FE0D2">BASTION</text>
-    <text x="774" y="337" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="20" font-weight="600" fill="#F2F4F8">Quantum Data Center</text>
-    <text x="774" y="365" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Adds quantum-safe encryption in place.</text>
-    <rect x="774" y="389" width="78" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
-    <text x="786" y="406.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">Pending</text>
+    <rect x="750" y="272" width="330" height="148" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="774" y="306" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1" fill="#7FE0D2">BASTION</text>
+    <text x="774" y="336" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">Quantum Data Center</text>
+    <text x="774" y="362" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Protection for data centers.</text>
+    <rect x="774" y="380" width="100" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
+    <text x="786" y="397.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">Coming soon</text>
+  </g>
+  <text x="560" y="466" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">bigdx.dev · Qvanta Robotics</text>
+  <g>
+    <rect x="40" y="496" width="340" height="148" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="64" y="530" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1" fill="#7FE0D2">SMALL UAVS</text>
+    <text x="64" y="560" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">Small UAVs</text>
+    <text x="64" y="586" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Aircraft with no pilot on board.</text>
+    <rect x="64" y="604" width="100" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
+    <text x="76" y="621.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">Coming soon</text>
+  </g>
+  <g>
+    <rect x="395" y="496" width="340" height="148" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="419" y="530" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1" fill="#7FE0D2">MEDIUM UAVS</text>
+    <text x="419" y="560" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">Medium UAVs</text>
+    <text x="419" y="586" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">The larger unmanned aircraft.</text>
+    <rect x="419" y="604" width="100" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
+    <text x="431" y="621.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">Coming soon</text>
+  </g>
+  <g>
+    <rect x="750" y="496" width="330" height="148" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="774" y="530" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1" fill="#7FE0D2">EMBODIED AI</text>
+    <text x="774" y="560" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">Embodied AI</text>
+    <text x="774" y="586" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Machines that sense and move.</text>
+    <rect x="774" y="604" width="100" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
+    <text x="786" y="621.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">Coming soon</text>
+  </g>
+  <g>
+    <rect x="40" y="660" width="510" height="148" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="64" y="694" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1" fill="#7FE0D2">C3REBELUM AI</text>
+    <text x="64" y="724" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">C3rebelum AI by Qvanta</text>
+    <text x="64" y="750" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">Many skills, working as one brain.</text>
+    <rect x="64" y="768" width="100" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
+    <text x="76" y="785.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">Coming soon</text>
+  </g>
+  <g>
+    <rect x="570" y="660" width="510" height="148" rx="18" fill="#0C2C2F" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="594" y="694" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="13" font-weight="700" letter-spacing="1" fill="#7FE0D2">AIMETR</text>
+    <text x="594" y="724" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="#F2F4F8">AIMetr by BioNorthTech</text>
+    <text x="594" y="750" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="14" fill="#97A3B6">AI plan use, cost, and resets.</text>
+    <rect x="594" y="768" width="100" height="26" rx="13" fill="#7FE0D2" fill-opacity="0.12" stroke="#7FE0D2" stroke-opacity="0.35"/>
+    <text x="606" y="785.5" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="12.5" font-weight="600" fill="#C9F3EC">Coming soon</text>
   </g>
 </svg>
