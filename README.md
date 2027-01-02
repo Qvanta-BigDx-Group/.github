@@ -1,5 +1,7 @@
 # Qvanta-BigDx-Group `.github`
 
+[![CI](https://github.com/Qvanta-BigDx-Group/.github/actions/workflows/ci.yml/badge.svg)](https://github.com/Qvanta-BigDx-Group/.github/actions/workflows/ci.yml)
+[![Code Scan](https://github.com/Qvanta-BigDx-Group/.github/actions/workflows/code-scan.yml/badge.svg)](https://github.com/Qvanta-BigDx-Group/.github/actions/workflows/code-scan.yml)
 [![Secret Scan](https://github.com/Qvanta-BigDx-Group/.github/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/Qvanta-BigDx-Group/.github/actions/workflows/secret-scan.yml)
 [![AI security scan](https://github.com/Qvanta-BigDx-Group/.github/actions/workflows/github-code-scanning/ai-scan/badge.svg)](https://github.com/Qvanta-BigDx-Group/.github/actions/workflows/github-code-scanning/ai-scan)
 
