@@ -1,5 +1,8 @@
 # Qvanta-BigDx-Group `.github`
 
+[![Secret Scan](https://github.com/Qvanta-BigDx-Group/.github/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/Qvanta-BigDx-Group/.github/actions/workflows/secret-scan.yml)
+[![AI security scan](https://github.com/Qvanta-BigDx-Group/.github/actions/workflows/github-code-scanning/ai-scan/badge.svg)](https://github.com/Qvanta-BigDx-Group/.github/actions/workflows/github-code-scanning/ai-scan)
+
 Public organization profile and community health files for **Qvanta® BigΔx**.
 
 **License:** Qvanta Group Individual Proprietary Software License — proprietary, all rights reserved. See [`LICENSE`](./LICENSE). Not open source.
